@@ -5,3 +5,5 @@ Welcome to the GitHubWikiDiscussionStudy wiki
 ## テスト
 
 ## テスト2
+
+画像のドロップ&ドロップはできない
